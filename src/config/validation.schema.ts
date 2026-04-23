@@ -1,0 +1,27 @@
+import * as Joi from 'joi';
+
+export const validationSchema = Joi.object({
+  NODE_ENV: Joi.string().valid('development', 'production', 'test').default('development'),
+  PORT: Joi.number().default(3000),
+  OPENAI_API_KEY: Joi.string().required(),
+  OPENAI_EMBEDDING_MODEL: Joi.string().default('text-embedding-3-small'),
+  OPENAI_CHAT_MODEL: Joi.string().default('gpt-4o-mini'),
+  QDRANT_API_URL: Joi.string().uri().default('http://localhost:6333'),
+  QDRANT_COLLECTION: Joi.string().default('documents'),
+  DATABASE_HOST: Joi.string().default('localhost'),
+  DATABASE_PORT: Joi.number().default(5432),
+  DATABASE_USER: Joi.string().default('postgres'),
+  DATABASE_PASSWORD: Joi.string().default('postgres'),
+  DATABASE_NAME: Joi.string().default('rag'),
+  REDIS_HOST: Joi.string().default('localhost'),
+  REDIS_PORT: Joi.number().default(6379),
+  REDIS_CACHE_DB: Joi.number().default(0),
+  REDIS_QUEUE_DB: Joi.number().default(1),
+  MINIO_ENDPOINT: Joi.string().default('localhost'),
+  MINIO_PORT: Joi.number().default(9000),
+  MINIO_USE_SSL: Joi.boolean().default(false),
+  MINIO_ACCESS_KEY: Joi.string().default('minio'),
+  MINIO_SECRET_KEY: Joi.string().default('minio12345'),
+  MINIO_BUCKET: Joi.string().default('documents'),
+  UPLOAD_MAX_FILE_SIZE_BYTES: Joi.number().default(20 * 1024 * 1024),
+});
