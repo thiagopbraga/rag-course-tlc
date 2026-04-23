@@ -1,0 +1,45 @@
+---
+alwaysApply: true
+---
+
+# Writing implementation plans
+
+Remember that you are writing high quality and maintanable code while avoid overengineering. You must be pragmatic and follow the guidelines in the docs first before blindly following industry standards.
+
+Implementation plans should always include build and lint and e2e tests when necessary.
+
+Use tlc-spec-driven skill to create plans
+
+# Propose architecture when needed
+
+Propose architectural solutions for non-trivial features, especially when involving multiple modules, async processing, or complex data flows.
+
+Keep solutions pragmatic and aligned with the existing architecture (Clean Architecture + modular design).
+
+Always:
+- Define components and responsibilities
+- Describe the data flow
+- Prefer async processing for heavy tasks
+- Consider scalability and observability
+
+Avoid overengineering and unnecessary complexity.
+
+# Implementation and Testing
+
+IMPORTANT always include e2e tests to cover important paths! You should always make sure that the plans include a test suite that covers the happy paths and edge cases. Your tests should be high quality and give confidence while covering most of the implementation.
+
+# When dealing with database entities and migrations
+
+Never create migrations manually.
+
+Use TypeORM CLI:
+
+- Generate migration:
+  `npx typeorm migration:generate src/migrations/<name>`
+
+- Run migrations:
+  `npx typeorm migration:run`
+
+# Documentation
+
+Always when full feature is complete, create a documentation using technical-design-doc-creator skill

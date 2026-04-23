@@ -1,0 +1,28 @@
+---
+alwaysApply: true
+description: when coding anything
+---
+
+# RAGProductContext Codebase Structure
+
+## Technology Stack
+
+### Core Technologies
+- **Backend Framework**: NestJS
+- **Database**: PostgreSQL
+- **ORM**: TypeORM
+- **API Documentation**: OpenAPI/Swagger (built into NestJS)
+
+### Development Tools
+- **Testing**: Jest
+- **HTTP Client**: Axios
+- **Caching**: Redis (>= 5.0.1)
+
+
+### Required Environment Variables
+- `OPENAI_API_KEY`: For LLM API access
+- `DATABASE_HOST`: For DataBase config
+- `DATABASE_USER`: For DataBase config
+- `DATABASE_PASSWORD`: For DataBase config
+- `DATABASE_PORT`: For DataBase config
+- Additional keys defined in `.env.example`
