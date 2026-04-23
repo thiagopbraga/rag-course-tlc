@@ -1,0 +1,15 @@
+process.env.OPENAI_API_KEY = process.env.OPENAI_API_KEY ?? 'sk-test';
+process.env.QDRANT_API_URL = process.env.QDRANT_API_URL ?? 'http://127.0.0.1:6333';
+process.env.QDRANT_COLLECTION = process.env.QDRANT_COLLECTION ?? 'documents';
+process.env.DATABASE_HOST = process.env.DATABASE_HOST ?? 'localhost';
+process.env.DATABASE_PORT = process.env.DATABASE_PORT ?? '5432';
+process.env.DATABASE_USER = process.env.DATABASE_USER ?? 'postgres';
+process.env.DATABASE_PASSWORD = process.env.DATABASE_PASSWORD ?? 'postgres';
+process.env.DATABASE_NAME = process.env.DATABASE_NAME ?? 'rag';
+process.env.REDIS_HOST = process.env.REDIS_HOST ?? 'localhost';
+process.env.REDIS_PORT = process.env.REDIS_PORT ?? '6379';
+process.env.MINIO_ENDPOINT = process.env.MINIO_ENDPOINT ?? 'localhost';
+process.env.MINIO_PORT = process.env.MINIO_PORT ?? '9000';
+process.env.MINIO_ACCESS_KEY = process.env.MINIO_ACCESS_KEY ?? 'minio';
+process.env.MINIO_SECRET_KEY = process.env.MINIO_SECRET_KEY ?? 'minio12345';
+process.env.MINIO_BUCKET = process.env.MINIO_BUCKET ?? 'documents';
